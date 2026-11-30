@@ -104,8 +104,8 @@
       <section class="hero-modern" id="top">
         <div class="hero-glow" aria-hidden="true"></div>
         <div class="container is-max-widescreen">
-          <div class="columns is-vcentered is-variable is-8">
-            <div class="column is-7 hero-text reveal">
+          <div class="columns is-centered">
+            <div class="column is-10 hero-text reveal">
               {{#if paper.metadata.venue}}<span class="hero-badge">{{paper.metadata.venue}}</span>{{/if}}
               <h1 class="hero-title">
                 <img class="hero-logo" src="./static/images/cryoDINO_logo_hero.png" alt="{{paper.metadata.short_title}}" />
@@ -130,17 +130,18 @@
                     <i class="{{icon}}"></i><span>{{name}}</span>
                   </a>
                 {{/each}}
-                <a href="#authors" class="pill-button is-ghost"><span>Authors</span></a>              </div>
-            </div>
-            <div class="column is-5 reveal">
-              {{#if paper.metadata.hero_video}}
-                <div class="hero-media">
-                  <video src="{{paper.metadata.hero_video.src}}" autoplay muted loop playsinline></video>
-                </div>
-                {{#if paper.metadata.hero_video.caption}}<p class="hero-media-caption">{{paper.metadata.hero_video.caption}}</p>{{/if}}
-              {{/if}}
+                <a href="#authors" class="pill-button is-ghost"><span>Authors</span></a>
+              </div>
             </div>
           </div>
+          {{#if paper.metadata.hero_video}}
+            <div class="hero-video-row reveal">
+              <div class="hero-media">
+                <video src="{{paper.metadata.hero_video.src}}" autoplay muted loop playsinline preload="auto"></video>
+              </div>
+              {{#if paper.metadata.hero_video.caption}}<p class="hero-media-caption">{{paper.metadata.hero_video.caption}}</p>{{/if}}
+            </div>
+          {{/if}}
         </div>
       </section>
 

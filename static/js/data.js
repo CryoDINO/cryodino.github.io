@@ -44,7 +44,7 @@ const paper = {
     subtitle:
       "A generalizable 3D foundation model for cryo-electron tomography",
     hero_video: {
-      src: "./static/videos/tiled_2x2.mp4",
+      src: "./static/videos/cryodino_overview.mp4",
       // caption:
       //   "CryoDINO learns generalizable 3D representations that transfer across the full spectrum of cryo-ET object identification challenges. Each panel shows a different downstream dataset from — thin actin filaments to densely packed organelle classes — all segmented by the same pretrained backbone with minimal annotations.",
     },

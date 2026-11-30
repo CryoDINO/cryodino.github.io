@@ -300,7 +300,13 @@ h3 {
   height: auto;
 }
 
+.hero-video-row {
+  max-width: 1100px;
+  margin: 2.5rem auto 0;
+}
+
 .hero-media-caption {
+  text-align: center;
   font-size: 0.85rem;
   line-height: 1.55;
   color: var(--muted);
