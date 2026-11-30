@@ -154,13 +154,8 @@ const paper = {
   link_items: [
     {
       name: "Paper",
-      link: "https://arxiv.org/pdf/2611.35228",
-      icon: "fas fa-file-pdf",
-    },
-    {
-      name: "arXiv",
       link: "https://arxiv.org/abs/2611.35228",
-      icon: "ai ai-arxiv",
+      icon: "fas fa-file-pdf",
     },
     {
       name: "Code",
