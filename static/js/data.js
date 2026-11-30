@@ -93,7 +93,7 @@ const paper = {
     { name: "Daphne Baron", affiliation: { number: "1" } },
     { name: "Ching-Yuan Yu", affiliation: { number: "1" } },
     { name: "Yeonwoo Seo", affiliation: { number: "6" } },
-    { name: "Baidu Li", affiliation: { number: "" } },
+    { name: "Baidu Li", affiliation: { number: "10" } },
     { name: "Elnaz Khalili Samani", affiliation: { number: "7" } },
     { name: "Mohammad T. Mazhab-Jafari", affiliation: { number: "4,7" } },
     { name: "Maged Goubran", affiliation: { number: "4,5,8,9" } },
@@ -152,16 +152,16 @@ const paper = {
     },
   ],
   link_items: [
-    // {
-    //   name: "Paper",
-    //   link: "https://example.com/paper.pdf",
-    //   icon: "fas fa-file-pdf",
-    // },
-    // {
-    //   name: "Arxiv",
-    //   link: "https://arxiv.org/abs/xxx",
-    //   icon: "ai ai-arxiv",
-    // },
+    {
+      name: "Paper",
+      link: "https://arxiv.org/pdf/2611.35228",
+      icon: "fas fa-file-pdf",
+    },
+    {
+      name: "arXiv",
+      link: "https://arxiv.org/abs/2611.35228",
+      icon: "ai ai-arxiv",
+    },
     {
       name: "Code",
       link: "https://github.com/bowang-lab/CryoDINO",
@@ -314,6 +314,10 @@ const paper = {
   bibtex: `@misc{attarpour2026cryodino,
   title  = {CryoDINO: A Generalizable 3D Foundation Model for Cryo-Electron Tomography},
   author = {Attarpour, Ahmadreza and Kim, Sumin and Xu, Tony and Chen, Charles and Baron, Daphne and Yu, Ching-Yuan and Seo, Yeonwoo and Li, Baidu and Khalili Samani, Elnaz and Mazhab-Jafari, Mohammad T. and Goubran, Maged and Rubin, Barry and Ma, Jun and Wang, Bo},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2611.35228},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.IV},
+  url    = {https://arxiv.org/abs/2611.35228}
 }`,
 };
